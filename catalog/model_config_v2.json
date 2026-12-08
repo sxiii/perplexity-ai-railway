@@ -1,18 +1,172 @@
 {
   "agentic_research_compare_models": [
-    "gpt56_sol_thinking",
-    "gemini37flashthinking"
+    "gpt6_2_sol_thinking",
+    "claude55opusthinking"
   ],
   "computer_config": [
     {
       "audience": null,
-      "description": "Perplexity 默认的 Computer 编排器模型",
+      "description": "Computer powered by GPT-6.2 Astra",
       "fast_model": null,
       "has_new_tag": false,
       "is_default": false,
-      "label": "编排器",
-      "model": "pplx_asi_glm",
+      "label": "GPT-6.2 Astra",
+      "model": "pplx_asi_gpt_6_2_astra",
+      "speed_options": null,
+      "subheading": "OpenAI's newest model for complex tasks.",
+      "subscription_tier": "pro",
+      "support_model_switching": true,
+      "tag_text": null
+    },
+    {
+      "audience": null,
+      "description": "Computer powered by GPT-6.2 Sol",
+      "fast_model": null,
+      "has_new_tag": false,
+      "is_default": false,
+      "label": "GPT-6.2 Sol",
+      "model": "pplx_asi_gpt_6_2_sol",
+      "speed_options": null,
+      "subheading": "OpenAI model for complex tasks.",
+      "subscription_tier": "pro",
+      "support_model_switching": true,
+      "tag_text": null
+    },
+    {
+      "audience": null,
+      "description": "Computer powered by Gemini 4 Carbon",
+      "fast_model": null,
+      "has_new_tag": false,
+      "is_default": false,
+      "label": "Gemini 4 Carbon",
+      "model": "pplx_asi_gemini_4_carbon",
+      "speed_options": null,
       "subheading": null,
+      "subscription_tier": "pro",
+      "support_model_switching": true,
+      "tag_text": null
+    },
+    {
+      "audience": null,
+      "description": "Computer powered by Gemini 4 Neon",
+      "fast_model": null,
+      "has_new_tag": false,
+      "is_default": false,
+      "label": "Gemini 4 Neon",
+      "model": "pplx_asi_gemini_neon",
+      "speed_options": null,
+      "subheading": null,
+      "subscription_tier": "pro",
+      "support_model_switching": true,
+      "tag_text": null
+    },
+    {
+      "audience": null,
+      "description": "Computer powered by Claude Fable 5.2",
+      "fast_model": null,
+      "has_new_tag": false,
+      "is_default": false,
+      "label": "Claude Fable 5.2",
+      "model": "pplx_asi_fable_5",
+      "speed_options": null,
+      "subheading": "Anthropic's most powerful model. Uses additional credits.",
+      "subscription_tier": "pro",
+      "support_model_switching": true,
+      "tag_text": null
+    },
+    {
+      "audience": null,
+      "description": "Computer powered by Claude Opus 5.5",
+      "fast_model": "pplx_asi_opus_fast",
+      "has_new_tag": false,
+      "is_default": false,
+      "label": "Claude Opus 5.5",
+      "model": "pplx_asi_opus",
+      "speed_options": [
+        {
+          "description": "Normal credit usage",
+          "label": "Normal",
+          "model": "pplx_asi_opus",
+          "speed": "standard"
+        },
+        {
+          "description": "Increased credit usage",
+          "label": "Fast",
+          "model": "pplx_asi_opus_fast",
+          "speed": "fast"
+        }
+      ],
+      "subheading": "Powerful model for complex tasks.",
+      "subscription_tier": "pro",
+      "support_model_switching": true,
+      "tag_text": null
+    },
+    {
+      "audience": null,
+      "description": "Computer powered by Claude Sonnet 5.5",
+      "fast_model": null,
+      "has_new_tag": false,
+      "is_default": false,
+      "label": "Claude Sonnet 5.5",
+      "model": "pplx_asi_sonnet",
+      "speed_options": null,
+      "subheading": "Great for most everyday tasks. Uses fewer credits.",
+      "subscription_tier": "pro",
+      "support_model_switching": true,
+      "tag_text": null
+    },
+    {
+      "audience": null,
+      "description": "Perplexity’s model for everyday tasks",
+      "fast_model": null,
+      "has_new_tag": false,
+      "is_default": false,
+      "label": "Computer-1",
+      "model": "pplx_asi_glm",
+      "speed_options": null,
+      "subheading": "Great for most tasks. Uses the fewest credits. US Hosted.",
+      "subscription_tier": "pro",
+      "support_model_switching": true,
+      "tag_text": null
+    },
+    {
+      "audience": null,
+      "description": "Computer powered by GLM 5.3",
+      "fast_model": null,
+      "has_new_tag": false,
+      "is_default": false,
+      "label": "GLM 5.3",
+      "model": "pplx_asi_glm_5_3",
+      "speed_options": null,
+      "subheading": "Great for most tasks. Uses the fewest credits. US Hosted.",
+      "subscription_tier": "pro",
+      "support_model_switching": true,
+      "tag_text": null
+    },
+    {
+      "audience": null,
+      "description": "Computer powered by Kimi K3",
+      "fast_model": null,
+      "has_new_tag": false,
+      "is_default": false,
+      "label": "Kimi K3",
+      "model": "pplx_asi_kimi_k3",
+      "speed_options": null,
+      "subheading": "Moonshot AI's latest model. US Hosted.",
+      "subscription_tier": "pro",
+      "support_model_switching": true,
+      "tag_text": null
+    },
+    {
+      "audience": null,
+      "description": "Computer powered by Grok 4.7",
+      "fast_model": null,
+      "has_new_tag": false,
+      "is_default": false,
+      "label": "Grok 4.7",
+      "model": "pplx_asi_grok",
+      "speed_options": null,
+      "subheading": "xAI's newest model for complex tasks.",
       "subscription_tier": "pro",
       "support_model_switching": true,
       "tag_text": null
@@ -21,790 +175,1135 @@
   "computer_harness": {
     "default_mode": "light",
     "modes": {
+      "high": {
+        "icon": "high",
+        "icon_dark_url": "https://r2cdn.perplexity.ai/mobile-app/mode/high_dark.png",
+        "icon_url": "https://r2cdn.perplexity.ai/mobile-app/mode/high.png",
+        "label": "High",
+        "orchestrator_effort": "medium",
+        "orchestrator_model": "pplx_asi_gpt_6_2_astra",
+        "subtitle_template": "{model} for deep thinking on complex tasks. More usage."
+      },
       "light": {
-        "label": "轻度",
+        "icon": "light",
+        "icon_dark_url": "https://r2cdn.perplexity.ai/mobile-app/mode/light_dark.png",
+        "icon_url": "https://r2cdn.perplexity.ai/mobile-app/mode/light.png",
+        "label": "Light",
+        "orchestrator_effort": "medium",
+        "orchestrator_model": "pplx_asi_sonnet",
+        "subtitle_template": "{model} for straightforward, everyday tasks."
+      },
+      "standard": {
+        "icon": "standard",
+        "icon_dark_url": "https://r2cdn.perplexity.ai/mobile-app/mode/standard_dark.png",
+        "icon_url": "https://r2cdn.perplexity.ai/mobile-app/mode/standard.png",
+        "label": "Standard",
+        "orchestrator_effort": "medium",
+        "orchestrator_model": "pplx_asi_opus",
+        "subtitle_template": "{model} for balanced reasoning and cost."
+      },
+      "ultra": {
+        "icon": "ultra",
+        "icon_dark_url": "https://r2cdn.perplexity.ai/mobile-app/mode/ultra_dark.png",
+        "icon_url": "https://r2cdn.perplexity.ai/mobile-app/mode/ultra.png",
+        "label": "Ultra",
         "orchestrator_effort": "high",
-        "orchestrator_model": "pplx_asi_glm",
-        "subtitle_template": "{model}，适合简单的日常任务。"
+        "orchestrator_model": "pplx_asi_fable_5",
+        "subtitle_template": "{model} for max effort and thoroughness. High usage."
       }
-    }
+    },
+    "role_default_mode": null,
+    "start_new_session_with_default_mode": false,
+    "use_default_for_draft": false
   },
   "config_schema": "v2",
   "default_models": {
     "agentic_research": "pplx_agentic_research",
-    "asi": "pplx_asi_glm",
+    "asi": "pplx_asi",
     "browser_agent": "comet_browser_agent",
     "research": "pplx_alpha",
-    "search": "pplx_pro",
+    "search": "turbo",
     "study": "pplx_study"
   },
   "models": {
     "chatgpt_tools": {
       "computer_effort": null,
-      "description": "OpenAI 的工具增强模型",
+      "description": "OpenAI's tool-enabled model",
       "label": "ChatGPT Tools",
       "mode": "search",
       "provider": "OPENAI",
+      "replaced_by": null,
       "short_name": null
     },
     "claude2": {
       "computer_effort": null,
-      "description": "Anthropic 的高级模型",
+      "description": "Anthropic's advanced model",
       "label": "Claude Sonnet 4.0",
       "mode": "search",
       "provider": "ANTHROPIC",
+      "replaced_by": null,
       "short_name": null
     },
     "claude37sonnetthinking": {
       "computer_effort": null,
-      "description": "Anthropic 的推理模型",
+      "description": "Anthropic's reasoning model",
       "label": "Claude Sonnet 4.0 Thinking",
       "mode": "search",
       "provider": "ANTHROPIC",
+      "replaced_by": null,
       "short_name": null
     },
     "claude40opus": {
       "computer_effort": null,
-      "description": "Anthropic 的 Opus 推理模型",
+      "description": "Anthropic's Opus reasoning model",
       "label": "Claude Opus 4.0",
       "mode": "search",
       "provider": "ANTHROPIC",
+      "replaced_by": null,
       "short_name": null
     },
     "claude40opusthinking": {
       "computer_effort": null,
-      "description": "Anthropic 的 Opus 推理模型，具备思考能力",
+      "description": "Anthropic's Opus reasoning model with thinking",
       "label": "Claude Opus 4.0 Thinking",
       "mode": "search",
       "provider": "ANTHROPIC",
+      "replaced_by": null,
       "short_name": null
     },
     "claude40sonnetthinking": {
       "computer_effort": null,
-      "description": "Anthropic 的推理模型",
+      "description": "Anthropic's reasoning model",
       "label": "Claude Sonnet 4.0 Thinking",
       "mode": "search",
       "provider": "ANTHROPIC",
+      "replaced_by": null,
       "short_name": null
     },
     "claude41opus": {
       "computer_effort": null,
-      "description": "Anthropic 的 Opus 推理模型",
+      "description": "Anthropic's Opus reasoning model",
       "label": "Claude Opus 4.1",
       "mode": "search",
       "provider": "ANTHROPIC",
+      "replaced_by": null,
       "short_name": null
     },
     "claude41opusthinking": {
       "computer_effort": null,
-      "description": "Anthropic 的 Opus 推理模型，具备思考能力",
+      "description": "Anthropic's Opus reasoning model with thinking",
       "label": "Claude Opus 4.1 Thinking",
       "mode": "search",
       "provider": "ANTHROPIC",
+      "replaced_by": null,
       "short_name": null
     },
     "claude45haiku": {
       "computer_effort": null,
-      "description": "Anthropic 的紧凑模型",
+      "description": "Anthropic's compact model",
       "label": "Claude Haiku 4.5",
       "mode": "search",
       "provider": "ANTHROPIC",
+      "replaced_by": null,
       "short_name": null
     },
     "claude45haikuthinking": {
       "computer_effort": null,
-      "description": "Anthropic 的紧凑型推理模型",
+      "description": "Anthropic's compact reasoning model",
       "label": "Claude Haiku 4.5 Thinking",
       "mode": "search",
       "provider": "ANTHROPIC",
+      "replaced_by": null,
       "short_name": null
     },
     "claude45opus": {
       "computer_effort": null,
-      "description": "Anthropic 最先进的模型",
+      "description": "Anthropic's most advanced model",
       "label": "Claude Opus 4.5",
       "mode": "search",
       "provider": "ANTHROPIC",
+      "replaced_by": null,
       "short_name": null
     },
     "claude45opusthinking": {
       "computer_effort": null,
-      "description": "Anthropic 的 Opus 推理模型，具备思考能力",
+      "description": "Anthropic's Opus reasoning model with thinking",
       "label": "Claude Opus 4.5 Thinking",
       "mode": "search",
       "provider": "ANTHROPIC",
+      "replaced_by": null,
       "short_name": null
     },
     "claude45sonnet": {
       "computer_effort": null,
-      "description": "Anthropic 的快速模型",
+      "description": "Anthropic's fast model",
       "label": "Claude Sonnet 4.5",
       "mode": "search",
       "provider": "ANTHROPIC",
+      "replaced_by": null,
       "short_name": null
     },
     "claude45sonnetthinking": {
       "computer_effort": null,
-      "description": "Anthropic 最新的推理模型",
+      "description": "Anthropic's newest reasoning model",
       "label": "Claude Sonnet 4.5 Thinking",
       "mode": "search",
       "provider": "ANTHROPIC",
+      "replaced_by": null,
       "short_name": null
     },
     "claude46opus": {
       "computer_effort": null,
-      "description": "Anthropic 最先进的模型",
+      "description": "Anthropic's most advanced model",
       "label": "Claude Opus 4.6",
       "mode": "search",
       "provider": "ANTHROPIC",
+      "replaced_by": null,
       "short_name": null
     },
     "claude46opusthinking": {
       "computer_effort": null,
-      "description": "Anthropic 的 Opus 推理模型，具备思考能力",
+      "description": "Anthropic's Opus reasoning model with thinking",
       "label": "Claude Opus 4.6 Thinking",
       "mode": "search",
       "provider": "ANTHROPIC",
+      "replaced_by": null,
       "short_name": null
     },
     "claude46sonnet": {
       "computer_effort": null,
-      "description": "Anthropic 的快速模型",
+      "description": "Anthropic's fast model",
       "label": "Claude Sonnet 4.6",
       "mode": "search",
       "provider": "ANTHROPIC",
+      "replaced_by": null,
       "short_name": null
     },
     "claude46sonnetthinking": {
       "computer_effort": null,
-      "description": "Anthropic 最新的推理模型",
+      "description": "Anthropic's newest reasoning model",
       "label": "Claude Sonnet 4.6 Thinking",
       "mode": "search",
       "provider": "ANTHROPIC",
+      "replaced_by": null,
       "short_name": null
     },
     "claude47opus": {
       "computer_effort": null,
-      "description": "Anthropic 最先进的模型",
+      "description": "Anthropic's most advanced model",
       "label": "Claude Opus 4.7",
       "mode": "search",
       "provider": "ANTHROPIC",
+      "replaced_by": null,
       "short_name": null
     },
     "claude47opusthinking": {
       "computer_effort": null,
-      "description": "Anthropic 最先进的具备思考能力的模型",
+      "description": "Anthropic's most advanced model with thinking",
       "label": "Claude Opus 4.7 Thinking",
       "mode": "search",
       "provider": "ANTHROPIC",
+      "replaced_by": null,
       "short_name": null
     },
     "claude48opus": {
       "computer_effort": null,
-      "description": "Anthropic 最先进的模型",
+      "description": "Anthropic's most advanced model",
       "label": "Claude Opus 4.8",
       "mode": "search",
       "provider": "ANTHROPIC",
+      "replaced_by": null,
       "short_name": null
     },
     "claude48opusthinking": {
       "computer_effort": null,
-      "description": "Anthropic 最先进的具备思考能力的模型",
+      "description": "Anthropic's most advanced model with thinking",
       "label": "Claude Opus 4.8 Thinking",
       "mode": "search",
       "provider": "ANTHROPIC",
+      "replaced_by": null,
       "short_name": null
     },
     "claude50sonnet": {
       "computer_effort": null,
-      "description": "Anthropic 的快速模型",
+      "description": "Anthropic's fast model",
       "label": "Claude Sonnet 5",
       "mode": "search",
       "provider": "ANTHROPIC",
+      "replaced_by": null,
       "short_name": "Sonnet 5"
     },
     "claude50sonnetthinking": {
       "computer_effort": null,
-      "description": "Anthropic 最新的推理模型",
+      "description": "Anthropic's newest reasoning model",
       "label": "Claude Sonnet 5 Thinking",
       "mode": "search",
       "provider": "ANTHROPIC",
+      "replaced_by": null,
       "short_name": "Sonnet 5"
+    },
+    "claude55haiku": {
+      "computer_effort": null,
+      "description": "Anthropic's compact model",
+      "label": "Claude Haiku 5.5",
+      "mode": "search",
+      "provider": "ANTHROPIC",
+      "replaced_by": null,
+      "short_name": "Haiku 5.5"
+    },
+    "claude55haikuthinking": {
+      "computer_effort": null,
+      "description": "Anthropic's compact reasoning model",
+      "label": "Claude Haiku 5.5 Thinking",
+      "mode": "search",
+      "provider": "ANTHROPIC",
+      "replaced_by": null,
+      "short_name": "Haiku 5.5"
     },
     "claude55opus": {
       "computer_effort": null,
-      "description": "Anthropic 最新模型",
+      "description": "Anthropic's latest model",
       "label": "Claude Opus 5.5",
       "mode": "search",
       "provider": "ANTHROPIC",
+      "replaced_by": null,
       "short_name": "Opus 5.5"
     },
     "claude55opusthinking": {
       "computer_effort": null,
-      "description": "Anthropic 最新的具备思考能力的模型",
+      "description": "Anthropic's latest model with thinking",
       "label": "Claude Opus 5.5 Thinking",
       "mode": "search",
       "provider": "ANTHROPIC",
+      "replaced_by": null,
       "short_name": "Opus 5.5"
+    },
+    "claude55sonnet": {
+      "computer_effort": null,
+      "description": "Anthropic's fast model",
+      "label": "Claude Sonnet 5.5",
+      "mode": "search",
+      "provider": "ANTHROPIC",
+      "replaced_by": null,
+      "short_name": "Sonnet 5.5"
+    },
+    "claude55sonnetthinking": {
+      "computer_effort": null,
+      "description": "Anthropic's newest reasoning model",
+      "label": "Claude Sonnet 5.5 Thinking",
+      "mode": "search",
+      "provider": "ANTHROPIC",
+      "replaced_by": null,
+      "short_name": "Sonnet 5.5"
     },
     "claudecode": {
       "computer_effort": null,
-      "description": "Anthropic 的编码代理",
+      "description": "Anthropic's coding agent",
       "label": "Claude Code",
       "mode": "search",
       "provider": "ANTHROPIC",
+      "replaced_by": null,
       "short_name": null
+    },
+    "claudefable51": {
+      "computer_effort": null,
+      "description": "Claude Fable 5.1 from Anthropic",
+      "label": "Claude Fable 5.1",
+      "mode": "search",
+      "provider": "ANTHROPIC",
+      "replaced_by": null,
+      "short_name": "Fable 5.1"
+    },
+    "claudefable51thinking": {
+      "computer_effort": null,
+      "description": "Claude Fable 5.1 with thinking from Anthropic",
+      "label": "Claude Fable 5.1 Thinking",
+      "mode": "search",
+      "provider": "ANTHROPIC",
+      "replaced_by": null,
+      "short_name": "Fable 5.1"
+    },
+    "claudefable52": {
+      "computer_effort": null,
+      "description": "Anthropic's most capable model",
+      "label": "Claude Fable 5.2",
+      "mode": "search",
+      "provider": "ANTHROPIC",
+      "replaced_by": null,
+      "short_name": "Fable 5.2"
+    },
+    "claudefable52thinking": {
+      "computer_effort": null,
+      "description": "Anthropic's most capable model with thinking",
+      "label": "Claude Fable 5.2 Thinking",
+      "mode": "search",
+      "provider": "ANTHROPIC",
+      "replaced_by": null,
+      "short_name": "Fable 5.2"
     },
     "codex": {
       "computer_effort": null,
-      "description": "OpenAI 的编码代理",
+      "description": "OpenAI's coding agent",
       "label": "Codex",
       "mode": "search",
       "provider": "OPENAI",
+      "replaced_by": null,
       "short_name": null
     },
     "comet_browser_agent": {
       "computer_effort": null,
-      "description": "选择最佳可用的浏览器代理模型",
+      "description": "Selects the best available browser agent model",
       "label": "Best",
       "mode": "browser_agent",
       "provider": null,
+      "replaced_by": null,
       "short_name": null
     },
     "comet_browser_agent_opus": {
       "computer_effort": null,
-      "description": "由 Claude Opus 4.8 提供支持的浏览器代理",
+      "description": "Browser agent powered by Claude Opus 4.8",
       "label": "Claude Opus 4.8",
       "mode": "browser_agent",
       "provider": "ANTHROPIC",
+      "replaced_by": null,
       "short_name": null
     },
     "comet_browser_agent_sonnet": {
       "computer_effort": null,
-      "description": "由 Claude Sonnet 5 提供支持的浏览器代理",
+      "description": "Browser agent powered by Claude Sonnet 5",
       "label": "Claude Sonnet 5",
       "mode": "browser_agent",
       "provider": "ANTHROPIC",
+      "replaced_by": null,
       "short_name": null
     },
     "experimental": {
       "computer_effort": null,
-      "description": "Perplexity 最新的自研模型。",
+      "description": "Perplexity's latest in-house model.",
       "label": "Sonar 2",
       "mode": "search",
       "provider": "PERPLEXITY",
+      "replaced_by": null,
       "short_name": null
     },
     "gemini25pro": {
       "computer_effort": null,
-      "description": "谷歌最新的模型",
+      "description": "Google's latest model",
       "label": "Gemini 2.5 Pro",
       "mode": "search",
       "provider": "GOOGLE",
+      "replaced_by": null,
       "short_name": null
     },
     "gemini30flash": {
       "computer_effort": null,
-      "description": "Google 的快速模型",
+      "description": "Google's fast model",
       "label": "Gemini 3 Flash",
       "mode": "search",
       "provider": "GOOGLE",
+      "replaced_by": null,
       "short_name": null
     },
     "gemini30flash_high": {
       "computer_effort": null,
-      "description": "Google 的快速模型",
+      "description": "Google's fast model",
       "label": "Gemini 3 Flash Thinking",
       "mode": "search",
       "provider": "GOOGLE",
+      "replaced_by": null,
       "short_name": null
     },
     "gemini30pro": {
       "computer_effort": null,
-      "description": "谷歌最先进的模型",
+      "description": "Google's most advanced model",
       "label": "Gemini 3 Pro",
       "mode": "search",
       "provider": "GOOGLE",
+      "replaced_by": null,
       "short_name": null
     },
     "gemini31pro_high": {
       "computer_effort": null,
-      "description": "Google 最新的具备思维能力的模型",
+      "description": "Google's latest model with thinking",
       "label": "Gemini 3.1 Pro Thinking",
       "mode": "search",
       "provider": "GOOGLE",
+      "replaced_by": null,
       "short_name": null
     },
     "gemini31pro_low": {
       "computer_effort": null,
-      "description": "谷歌最新的模型",
+      "description": "Google's latest model",
       "label": "Gemini 3.1 Pro",
       "mode": "search",
       "provider": "GOOGLE",
+      "replaced_by": null,
       "short_name": null
     },
     "gemini35flash": {
       "computer_effort": null,
-      "description": "Google 的快速模型",
+      "description": "Google's fast model",
       "label": "Gemini 3.5 Flash",
       "mode": "search",
       "provider": "GOOGLE",
+      "replaced_by": null,
       "short_name": null
     },
     "gemini35flash_high": {
       "computer_effort": null,
-      "description": "谷歌的具备思考能力的高速模型",
+      "description": "Google's fast model with thinking",
       "label": "Gemini 3.5 Flash Thinking",
       "mode": "search",
       "provider": "GOOGLE",
+      "replaced_by": null,
       "short_name": null
     },
     "gemini35flash_medium": {
       "computer_effort": null,
-      "description": "谷歌的中等思考速度型快模型",
+      "description": "Google's fast model with medium thinking",
       "label": "Gemini 3.5 Flash Medium Thinking",
       "mode": "search",
       "provider": "GOOGLE",
+      "replaced_by": null,
       "short_name": null
     },
     "gemini37flash": {
       "computer_effort": null,
-      "description": "谷歌最新的模型",
+      "description": "Google's latest model",
       "label": "Gemini 3.7 Flash",
       "mode": "search",
       "provider": "GOOGLE",
+      "replaced_by": null,
       "short_name": null
     },
     "gemini37flashthinking": {
       "computer_effort": null,
-      "description": "Google 最新的具备思维能力的模型",
+      "description": "Google's latest model with thinking",
       "label": "Gemini 3.7 Flash Thinking",
       "mode": "search",
       "provider": "GOOGLE",
+      "replaced_by": null,
       "short_name": null
     },
     "gemini38flash": {
       "computer_effort": null,
-      "description": "谷歌最新的模型",
+      "description": "Google's fast model",
       "label": "Gemini 3.8 Flash",
       "mode": "search",
       "provider": "GOOGLE",
+      "replaced_by": null,
       "short_name": null
     },
     "gemini38flashthinking": {
       "computer_effort": null,
-      "description": "Google 最新的具备思维能力的模型",
+      "description": "Google's fast model with thinking",
       "label": "Gemini 3.8 Flash Thinking",
       "mode": "search",
       "provider": "GOOGLE",
+      "replaced_by": null,
+      "short_name": null
+    },
+    "gemini4argon": {
+      "computer_effort": null,
+      "description": "Gemini 4 Argon from Google",
+      "label": "Gemini 4 Argon",
+      "mode": "search",
+      "provider": "GOOGLE",
+      "replaced_by": null,
+      "short_name": null
+    },
+    "gemini4argonthinking": {
+      "computer_effort": null,
+      "description": "Gemini 4 Argon with thinking from Google",
+      "label": "Gemini 4 Argon Thinking",
+      "mode": "search",
+      "provider": "GOOGLE",
+      "replaced_by": null,
+      "short_name": null
+    },
+    "gemini4carbon": {
+      "computer_effort": null,
+      "description": "Google's most powerful model",
+      "label": "Gemini 4 Carbon",
+      "mode": "search",
+      "provider": "GOOGLE",
+      "replaced_by": null,
+      "short_name": null
+    },
+    "gemini4carbonthinking": {
+      "computer_effort": null,
+      "description": "Google's most powerful model with thinking",
+      "label": "Gemini 4 Carbon Thinking",
+      "mode": "search",
+      "provider": "GOOGLE",
+      "replaced_by": null,
+      "short_name": null
+    },
+    "gemini4hydrogen": {
+      "computer_effort": null,
+      "description": "Gemini 4 Hydrogen from Google",
+      "label": "Gemini 4 Hydrogen",
+      "mode": "search",
+      "provider": "GOOGLE",
+      "replaced_by": null,
+      "short_name": null
+    },
+    "gemini4hydrogenthinking": {
+      "computer_effort": null,
+      "description": "Gemini 4 Hydrogen with thinking from Google",
+      "label": "Gemini 4 Hydrogen Thinking",
+      "mode": "search",
+      "provider": "GOOGLE",
+      "replaced_by": null,
+      "short_name": null
+    },
+    "geminineon": {
+      "computer_effort": null,
+      "description": "Google's latest model",
+      "label": "Gemini 4 Neon",
+      "mode": "search",
+      "provider": "GOOGLE",
+      "replaced_by": null,
+      "short_name": null
+    },
+    "geminineonthinking": {
+      "computer_effort": null,
+      "description": "Google's latest model with thinking",
+      "label": "Gemini 4 Neon Thinking",
+      "mode": "search",
+      "provider": "GOOGLE",
+      "replaced_by": null,
       "short_name": null
     },
     "glm_5_2": {
       "computer_effort": null,
-      "description": "Z.ai 的高级模型",
+      "description": "Z.ai's advanced model",
       "label": "GLM-5.2",
       "mode": "search",
       "provider": "ZAI",
+      "replaced_by": null,
       "short_name": null
     },
     "glm_5_3_thinking": {
       "computer_effort": null,
-      "description": "Z.ai 的高级模型",
+      "description": "Z.ai's advanced model",
       "label": "GLM-5.3",
       "mode": "search",
       "provider": "ZAI",
+      "replaced_by": null,
       "short_name": null
     },
     "gpt41": {
       "computer_effort": null,
-      "description": "OpenAI 的高级模型",
+      "description": "OpenAI's advanced model",
       "label": "GPT-4.1",
       "mode": "search",
       "provider": "OPENAI",
+      "replaced_by": null,
       "short_name": null
     },
     "gpt4o": {
       "computer_effort": null,
-      "description": "OpenAI 的多功能模型",
+      "description": "OpenAI's versatile model",
       "label": "GPT-4o",
       "mode": "search",
       "provider": "OPENAI",
+      "replaced_by": null,
       "short_name": null
     },
     "gpt5": {
       "computer_effort": null,
-      "description": "OpenAI 的最新模型",
+      "description": "OpenAI's latest model",
       "label": "GPT-5",
       "mode": "search",
       "provider": "OPENAI",
+      "replaced_by": null,
       "short_name": null
     },
     "gpt51": {
       "computer_effort": null,
-      "description": "OpenAI 的最新模型",
+      "description": "OpenAI's latest model",
       "label": "GPT-5.1",
       "mode": "search",
       "provider": "OPENAI",
+      "replaced_by": null,
       "short_name": null
     },
     "gpt51_low_thinking": {
       "computer_effort": null,
-      "description": "OpenAI 最新的低推理负载模型",
+      "description": "OpenAI's latest model with low reasoning effort",
       "label": "GPT-5.1 Low Thinking",
       "mode": "search",
       "provider": "OPENAI",
+      "replaced_by": null,
       "short_name": null
     },
     "gpt51_thinking": {
       "computer_effort": null,
-      "description": "具备思考能力的 OpenAI 最新模型",
+      "description": "OpenAI's latest model with thinking",
       "label": "GPT-5.1 Thinking",
       "mode": "search",
       "provider": "OPENAI",
+      "replaced_by": null,
       "short_name": null
     },
     "gpt52": {
       "computer_effort": null,
-      "description": "OpenAI 的最新模型",
+      "description": "OpenAI's latest model",
       "label": "GPT-5.2",
       "mode": "search",
       "provider": "OPENAI",
+      "replaced_by": null,
       "short_name": null
     },
     "gpt52_pro": {
       "computer_effort": null,
-      "description": "OpenAI 最强大的推理模型",
+      "description": "OpenAI's most powerful reasoning model",
       "label": "GPT-5.2 Pro",
       "mode": "search",
       "provider": "OPENAI",
+      "replaced_by": null,
       "short_name": null
     },
     "gpt52_thinking": {
       "computer_effort": null,
-      "description": "具备思考能力的 OpenAI 最新模型",
+      "description": "OpenAI's latest model with thinking",
       "label": "GPT-5.2 Thinking",
       "mode": "search",
       "provider": "OPENAI",
+      "replaced_by": null,
       "short_name": null
     },
     "gpt53codex": {
       "computer_effort": null,
-      "description": "OpenAI 的编码模型",
+      "description": "OpenAI's coding model",
       "label": "GPT-5.3 Codex",
       "mode": "search",
       "provider": "OPENAI",
+      "replaced_by": null,
       "short_name": null
     },
     "gpt54": {
       "computer_effort": null,
-      "description": "OpenAI 的多功能模型",
+      "description": "OpenAI's versatile model",
       "label": "GPT-5.4",
       "mode": "search",
       "provider": "OPENAI",
+      "replaced_by": null,
       "short_name": null
     },
     "gpt54_thinking": {
       "computer_effort": null,
-      "description": "具有思考能力的 OpenAI 多功能模型",
+      "description": "OpenAI's versatile model with thinking",
       "label": "GPT-5.4 Thinking",
       "mode": "search",
       "provider": "OPENAI",
+      "replaced_by": null,
       "short_name": null
     },
     "gpt55": {
       "computer_effort": null,
-      "description": "OpenAI 的最新模型",
+      "description": "OpenAI's latest model",
       "label": "GPT-5.5",
       "mode": "search",
       "provider": "OPENAI",
+      "replaced_by": null,
       "short_name": null
     },
     "gpt55_thinking": {
       "computer_effort": null,
-      "description": "具备思考能力的 OpenAI 最新模型",
+      "description": "OpenAI's latest model with thinking",
       "label": "GPT-5.5 Thinking",
       "mode": "search",
       "provider": "OPENAI",
+      "replaced_by": null,
       "short_name": null
     },
     "gpt56_sol": {
       "computer_effort": null,
-      "description": "OpenAI 最强大的模型",
+      "description": "GPT-5.6 Sol from OpenAI",
       "label": "GPT-5.6 Sol",
       "mode": "search",
       "provider": "OPENAI",
+      "replaced_by": null,
       "short_name": null
     },
     "gpt56_sol_thinking": {
       "computer_effort": null,
-      "description": "OpenAI 最强大的具备思考能力的模型",
+      "description": "GPT-5.6 Sol with thinking from OpenAI",
       "label": "GPT-5.6 Sol Thinking",
       "mode": "search",
       "provider": "OPENAI",
+      "replaced_by": null,
       "short_name": null
     },
     "gpt56_terra": {
       "computer_effort": null,
-      "description": "OpenAI 的多功能模型",
+      "description": "OpenAI's versatile model",
       "label": "GPT-5.6 Terra",
       "mode": "search",
       "provider": "OPENAI",
+      "replaced_by": null,
       "short_name": null
     },
     "gpt56_terra_thinking": {
       "computer_effort": null,
-      "description": "具有思考能力的 OpenAI 多功能模型",
+      "description": "OpenAI's versatile model with thinking",
       "label": "GPT-5.6 Terra Thinking",
       "mode": "search",
       "provider": "OPENAI",
+      "replaced_by": null,
       "short_name": null
     },
     "gpt5_mini": {
       "computer_effort": null,
-      "description": "OpenAI 的精简模型",
+      "description": "OpenAI's compact model",
       "label": "GPT-5 Mini",
       "mode": "search",
       "provider": "OPENAI",
+      "replaced_by": null,
       "short_name": null
     },
     "gpt5_nano": {
       "computer_effort": null,
-      "description": "OpenAI 的最小模型",
+      "description": "OpenAI's smallest model",
       "label": "GPT-5 Nano",
       "mode": "search",
       "provider": "OPENAI",
+      "replaced_by": null,
       "short_name": null
     },
     "gpt5_pro": {
       "computer_effort": null,
-      "description": "OpenAI 最新、最强大的推理模型",
+      "description": "OpenAI's latest, most powerful reasoning model",
       "label": "GPT-5 Pro",
       "mode": "search",
       "provider": "OPENAI",
+      "replaced_by": null,
       "short_name": null
     },
     "gpt5_thinking": {
       "computer_effort": null,
-      "description": "具备思考能力的 OpenAI 最新模型",
+      "description": "OpenAI's latest model with thinking",
       "label": "GPT-5 Thinking",
       "mode": "search",
       "provider": "OPENAI",
+      "replaced_by": null,
+      "short_name": null
+    },
+    "gpt6_1_sol": {
+      "computer_effort": null,
+      "description": "OpenAI's versatile model",
+      "label": "GPT-6.1 Sol",
+      "mode": "search",
+      "provider": "OPENAI",
+      "replaced_by": null,
+      "short_name": null
+    },
+    "gpt6_1_sol_thinking": {
+      "computer_effort": null,
+      "description": "OpenAI's versatile model with thinking",
+      "label": "GPT-6.1 Sol Thinking",
+      "mode": "search",
+      "provider": "OPENAI",
+      "replaced_by": null,
+      "short_name": null
+    },
+    "gpt6_2_astra": {
+      "computer_effort": null,
+      "description": "OpenAI's most capable model",
+      "label": "GPT-6.2 Astra",
+      "mode": "search",
+      "provider": "OPENAI",
+      "replaced_by": null,
+      "short_name": null
+    },
+    "gpt6_2_astra_thinking": {
+      "computer_effort": null,
+      "description": "OpenAI's most capable model with thinking",
+      "label": "GPT-6.2 Astra Thinking",
+      "mode": "search",
+      "provider": "OPENAI",
+      "replaced_by": null,
+      "short_name": null
+    },
+    "gpt6_2_sol": {
+      "computer_effort": null,
+      "description": "OpenAI's versatile model",
+      "label": "GPT-6.2 Sol",
+      "mode": "search",
+      "provider": "OPENAI",
+      "replaced_by": null,
+      "short_name": null
+    },
+    "gpt6_2_sol_thinking": {
+      "computer_effort": null,
+      "description": "OpenAI's versatile model with thinking",
+      "label": "GPT-6.2 Sol Thinking",
+      "mode": "search",
+      "provider": "OPENAI",
+      "replaced_by": null,
+      "short_name": null
+    },
+    "gpt6_astra": {
+      "computer_effort": null,
+      "description": "GPT-6 Astra from OpenAI",
+      "label": "GPT-6 Astra",
+      "mode": "search",
+      "provider": "OPENAI",
+      "replaced_by": null,
+      "short_name": null
+    },
+    "gpt6_astra_thinking": {
+      "computer_effort": null,
+      "description": "GPT-6 Astra with thinking from OpenAI",
+      "label": "GPT-6 Astra Thinking",
+      "mode": "search",
+      "provider": "OPENAI",
+      "replaced_by": null,
       "short_name": null
     },
     "gpt6_sol": {
       "computer_effort": null,
-      "description": "OpenAI 的多功能模型",
+      "description": "OpenAI's versatile model",
       "label": "GPT-6 Sol",
       "mode": "search",
       "provider": "OPENAI",
+      "replaced_by": null,
       "short_name": null
     },
     "gpt6_sol_thinking": {
       "computer_effort": null,
-      "description": "具有思考能力的 OpenAI 多功能模型",
+      "description": "OpenAI's versatile model with thinking",
       "label": "GPT-6 Sol Thinking",
       "mode": "search",
       "provider": "OPENAI",
+      "replaced_by": null,
       "short_name": null
     },
     "grok": {
       "computer_effort": null,
-      "description": "xAI 的 Grok 3 模型",
+      "description": "xAI's Grok 3 model",
       "label": "Grok 3 Beta",
       "mode": "search",
       "provider": "XAI",
+      "replaced_by": null,
       "short_name": null
     },
     "grok4": {
       "computer_effort": null,
-      "description": "xAI 的推理模型",
+      "description": "xAI's reasoning model",
       "label": "Grok 4",
       "mode": "search",
       "provider": "XAI",
+      "replaced_by": null,
       "short_name": null
     },
     "grok41nonreasoning": {
       "computer_effort": null,
-      "description": "xAI 的最新模型",
+      "description": "xAI's latest model",
       "label": "Grok 4.1",
       "mode": "search",
       "provider": "XAI",
+      "replaced_by": null,
       "short_name": null
     },
     "grok41reasoning": {
       "computer_effort": null,
-      "description": "xAI 的最新模型",
+      "description": "xAI's latest model",
       "label": "Grok 4.1",
       "mode": "search",
       "provider": "XAI",
+      "replaced_by": null,
       "short_name": null
     },
     "grok45low": {
       "computer_effort": null,
-      "description": "xAI 的最先进模型",
+      "description": "xAI's most advanced model",
       "label": "Grok 4.5",
       "mode": "search",
       "provider": "XAI",
+      "replaced_by": null,
       "short_name": null
     },
     "grok45medium": {
       "computer_effort": null,
-      "description": "xAI 的最先进模型",
+      "description": "xAI's most advanced model",
       "label": "Grok 4.5 Thinking",
       "mode": "search",
       "provider": "XAI",
+      "replaced_by": null,
       "short_name": null
     },
     "grok46low": {
       "computer_effort": null,
-      "description": "xAI 的最先进模型",
+      "description": "Grok 4.6 from xAI",
       "label": "Grok 4.6",
       "mode": "search",
       "provider": "XAI",
+      "replaced_by": null,
       "short_name": null
     },
     "grok46medium": {
       "computer_effort": null,
-      "description": "xAI 的最先进模型",
+      "description": "Grok 4.6 from xAI",
       "label": "Grok 4.6 Thinking",
       "mode": "search",
       "provider": "XAI",
+      "replaced_by": null,
       "short_name": null
     },
     "grok47": {
       "computer_effort": null,
-      "description": "xAI 的最先进模型",
+      "description": "xAI's most advanced model",
       "label": "Grok 4.7",
       "mode": "search",
       "provider": "XAI",
+      "replaced_by": null,
       "short_name": null
     },
     "grok47thinking": {
       "computer_effort": null,
-      "description": "xAI 的最先进模型",
+      "description": "xAI's most advanced model",
       "label": "Grok 4.7 Thinking",
       "mode": "search",
       "provider": "XAI",
+      "replaced_by": null,
       "short_name": null
     },
     "grok4nonthinking": {
       "computer_effort": null,
-      "description": "xAI 的高级模型",
+      "description": "xAI's advanced model",
       "label": "Grok 4",
       "mode": "search",
       "provider": "XAI",
+      "replaced_by": null,
       "short_name": null
     },
     "kimik25thinking": {
       "computer_effort": null,
-      "description": "Moonshot AI 的最新模型",
+      "description": "Moonshot AI's latest model",
       "label": "Kimi K2.5 Thinking",
       "mode": "search",
       "provider": "MOONSHOT_AI",
+      "replaced_by": null,
       "short_name": null
     },
     "kimik26instant": {
       "computer_effort": null,
-      "description": "Moonshot AI 的最新模型",
+      "description": "Moonshot AI's latest model",
       "label": "Kimi K2.6",
       "mode": "search",
       "provider": "MOONSHOT_AI",
+      "replaced_by": null,
       "short_name": null
     },
     "kimik26thinking": {
       "computer_effort": null,
-      "description": "Moonshot AI 最新的具备思考能力的模型",
+      "description": "Moonshot AI's latest model with Thinking",
       "label": "Kimi K2.6 Thinking",
       "mode": "search",
       "provider": "MOONSHOT_AI",
+      "replaced_by": null,
       "short_name": null
     },
     "kimik2thinking": {
       "computer_effort": null,
-      "description": "Moonshot AI 的最新模型",
+      "description": "Moonshot AI's latest model",
       "label": "Kimi K2",
       "mode": "search",
       "provider": "MOONSHOT_AI",
+      "replaced_by": null,
       "short_name": null
     },
     "kimik3thinking": {
       "computer_effort": null,
-      "description": "Moonshot AI 最新的具备思考能力的模型",
+      "description": "Moonshot AI's latest model with Thinking",
       "label": "Kimi K3",
       "mode": "search",
       "provider": "MOONSHOT_AI",
+      "replaced_by": null,
       "short_name": null
     },
     "nanobanana2": {
       "computer_effort": null,
-      "description": "谷歌的图像生成模型",
+      "description": "Google's image generation model",
       "label": "Nano Banana 2",
       "mode": "search",
       "provider": "GOOGLE",
+      "replaced_by": null,
       "short_name": null
     },
     "nanobananapro": {
       "computer_effort": null,
-      "description": "Google 的高级图像生成模型",
+      "description": "Google's advanced image generation model",
       "label": "Nano Banana Pro",
       "mode": "search",
       "provider": "GOOGLE",
+      "replaced_by": null,
       "short_name": null
     },
-    "nv_nemotron_3_super": {
+    "nv_nemotron_3_5_super": {
       "computer_effort": null,
-      "description": "NVIDIA 的 Nemotron 3 Super 120B 模型",
-      "label": "Nemotron 3 Super",
+      "description": "NVIDIA's Nemotron 3.5 Super VL model",
+      "label": "Nemotron 3.5 Super VL",
       "mode": "search",
       "provider": "NVIDIA",
+      "replaced_by": null,
       "short_name": null
     },
     "nv_nemotron_3_ultra": {
       "computer_effort": null,
-      "description": "英伟达的 Nemotron 3 Ultra 550B 模型",
+      "description": "NVIDIA's Nemotron 3 Ultra 550B model",
       "label": "Nemotron 3 Ultra",
       "mode": "search",
       "provider": "NVIDIA",
+      "replaced_by": null,
       "short_name": null
     },
     "o3pro": {
       "computer_effort": null,
-      "description": "OpenAI 功能强大的推理模型",
+      "description": "OpenAI's powerful reasoning model",
       "label": "o3-pro",
       "mode": "search",
       "provider": "OPENAI",
+      "replaced_by": null,
       "short_name": null
     },
     "o4mini": {
       "computer_effort": null,
-      "description": "OpenAI 最新的推理模型",
+      "description": "OpenAI's latest reasoning model",
       "label": "o4-mini",
       "mode": "research",
       "provider": "OPENAI",
+      "replaced_by": null,
       "short_name": null
     },
     "pplx_agentic_research": {
       "computer_effort": null,
-      "description": "将研究任务委派给专业的子代理",
+      "description": "Delegate research tasks to specialized sub-agents",
       "label": "Agentic research",
       "mode": "agentic_research",
       "provider": "PERPLEXITY",
+      "replaced_by": null,
       "short_name": null
     },
     "pplx_alpha": {
       "computer_effort": null,
-      "description": "针对常规研究，快速且全面",
+      "description": "Fast and thorough for routine research",
       "label": "Deep research",
       "mode": "research",
       "provider": "PERPLEXITY",
+      "replaced_by": null,
       "short_name": null
     },
     "pplx_asi": {
       "computer_effort": null,
-      "description": "计算机（默认模型）",
+      "description": "Computer (default model)",
       "label": "Computer",
       "mode": "asi",
       "provider": "ANTHROPIC",
+      "replaced_by": null,
       "short_name": null
     },
     "pplx_asi_astra": {
@@ -818,10 +1317,11 @@
         ],
         "default_reasoning_effort": "medium"
       },
-      "description": "由 Astra 驱动的计算机",
+      "description": "Computer powered by GPT-6 Astra",
       "label": "GPT-6 Astra",
       "mode": "asi",
       "provider": "OPENAI",
+      "replaced_by": "pplx_asi_gpt_6_2_astra",
       "short_name": "Astra"
     },
     "pplx_asi_astra_fast": {
@@ -835,19 +1335,59 @@
         ],
         "default_reasoning_effort": "medium"
       },
-      "description": "由 Astra Fast 驱动的计算机",
+      "description": "Computer powered by GPT-6 Astra Fast",
       "label": "GPT-6 Astra Fast",
       "mode": "asi",
       "provider": "OPENAI",
+      "replaced_by": null,
+      "short_name": "Astra"
+    },
+    "pplx_asi_astra_ultrafast": {
+      "computer_effort": {
+        "allowed_reasoning_efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ],
+        "default_reasoning_effort": "medium"
+      },
+      "description": "Computer powered by GPT-6 Astra Ultrafast",
+      "label": "GPT-6 Astra Ultrafast",
+      "mode": "asi",
+      "provider": "OPENAI",
+      "replaced_by": null,
       "short_name": "Astra"
     },
     "pplx_asi_deepseek_v4_pro": {
-      "computer_effort": null,
-      "description": "由 DeepSeek V4 Pro 驱动的电脑",
+      "computer_effort": {
+        "allowed_reasoning_efforts": [
+          "high"
+        ],
+        "default_reasoning_effort": "high"
+      },
+      "description": "Computer powered by DeepSeek V4 Pro",
       "label": "DeepSeek V4 Pro",
       "mode": "asi",
       "provider": "DEEPSEEK",
+      "replaced_by": null,
       "short_name": null
+    },
+    "pplx_asi_dsv41_flash_1201b": {
+      "computer_effort": {
+        "allowed_reasoning_efforts": [
+          "low",
+          "high"
+        ],
+        "default_reasoning_effort": "low"
+      },
+      "description": "Computer powered by DeepSeek V4.1 Flash 1201B",
+      "label": "DeepSeek V4.1 Flash 1201B",
+      "mode": "asi",
+      "provider": "DEEPSEEK",
+      "replaced_by": null,
+      "short_name": "DS Flash 1201B"
     },
     "pplx_asi_fable_5": {
       "computer_effort": {
@@ -860,19 +1400,86 @@
         ],
         "default_reasoning_effort": "high"
       },
-      "description": "由 Claude Fable 5.1 提供支持的电脑",
-      "label": "Claude Fable 5.1",
+      "description": "Computer powered by Claude Fable 5.2",
+      "label": "Claude Fable 5.2",
       "mode": "asi",
       "provider": "ANTHROPIC",
-      "short_name": "Fable 5.1"
+      "replaced_by": null,
+      "short_name": "Fable 5.2"
     },
     "pplx_asi_gemini_3_8_flash": {
       "computer_effort": null,
-      "description": "由 Gemini 3.8 Flash 驱动的电脑",
+      "description": "Computer powered by Gemini 3.8 Flash",
       "label": "Gemini 3.8 Flash",
       "mode": "asi",
       "provider": "GOOGLE",
+      "replaced_by": null,
       "short_name": null
+    },
+    "pplx_asi_gemini_4_argon": {
+      "computer_effort": {
+        "allowed_reasoning_efforts": [
+          "low",
+          "medium",
+          "high"
+        ],
+        "default_reasoning_effort": "medium"
+      },
+      "description": "Computer powered by Gemini 4 Argon",
+      "label": "Gemini 4 Argon",
+      "mode": "asi",
+      "provider": "GOOGLE",
+      "replaced_by": null,
+      "short_name": "Argon"
+    },
+    "pplx_asi_gemini_4_carbon": {
+      "computer_effort": {
+        "allowed_reasoning_efforts": [
+          "low",
+          "medium",
+          "high"
+        ],
+        "default_reasoning_effort": "medium"
+      },
+      "description": "Computer powered by Gemini 4 Carbon",
+      "label": "Gemini 4 Carbon",
+      "mode": "asi",
+      "provider": "GOOGLE",
+      "replaced_by": null,
+      "short_name": "Carbon"
+    },
+    "pplx_asi_gemini_4_hydrogen": {
+      "computer_effort": {
+        "allowed_reasoning_efforts": [
+          "low",
+          "medium",
+          "high"
+        ],
+        "default_reasoning_effort": "medium"
+      },
+      "description": "Computer powered by Gemini 4 Hydrogen",
+      "label": "Gemini 4 Hydrogen",
+      "mode": "asi",
+      "provider": "GOOGLE",
+      "replaced_by": null,
+      "short_name": "Hydrogen"
+    },
+    "pplx_asi_gemini_neon": {
+      "computer_effort": {
+        "allowed_reasoning_efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ],
+        "default_reasoning_effort": "medium"
+      },
+      "description": "Computer powered by Gemini 4 Neon",
+      "label": "Gemini 4 Neon",
+      "mode": "asi",
+      "provider": "GOOGLE",
+      "replaced_by": null,
+      "short_name": "Neon"
     },
     "pplx_asi_glm": {
       "computer_effort": {
@@ -885,10 +1492,11 @@
         ],
         "default_reasoning_effort": "high"
       },
-      "description": "Perplexity 默认的 Computer 编排器模型",
-      "label": "编排器",
+      "description": "Perplexity’s model for everyday tasks",
+      "label": "Computer-1",
       "mode": "asi",
       "provider": "PERPLEXITY",
+      "replaced_by": null,
       "short_name": null
     },
     "pplx_asi_glm_5_3": {
@@ -902,34 +1510,38 @@
         ],
         "default_reasoning_effort": "high"
       },
-      "description": "由 GLM 5.3 驱动的计算机",
+      "description": "Computer powered by GLM 5.3",
       "label": "GLM 5.3",
       "mode": "asi",
       "provider": "ZAI",
+      "replaced_by": null,
       "short_name": null
     },
     "pplx_asi_glm_pt_0728": {
       "computer_effort": null,
-      "description": "由后训练的 GLM 5.2 提供动力的计算机",
+      "description": "Computer powered by post-trained GLM 5.2",
       "label": "Preview (GLM 5.2 PT-based)",
       "mode": "asi",
       "provider": "PERPLEXITY",
+      "replaced_by": null,
       "short_name": null
     },
     "pplx_asi_gpt54": {
       "computer_effort": null,
-      "description": "由 GPT-5.4 驱动的电脑",
+      "description": "Computer powered by GPT-5.4",
       "label": "GPT-5.4",
       "mode": "asi",
       "provider": "OPENAI",
+      "replaced_by": null,
       "short_name": null
     },
     "pplx_asi_gpt_55": {
       "computer_effort": null,
-      "description": "由 GPT-5.5 提供支持的电脑",
+      "description": "Computer powered by GPT-5.5",
       "label": "GPT-5.5",
       "mode": "asi",
       "provider": "OPENAI",
+      "replaced_by": null,
       "short_name": null
     },
     "pplx_asi_gpt_56_sol": {
@@ -943,10 +1555,11 @@
         ],
         "default_reasoning_effort": "medium"
       },
-      "description": "由 GPT-5.6 Sol 驱动的电脑",
+      "description": "Computer powered by GPT-5.6 Sol",
       "label": "GPT-5.6 Sol",
       "mode": "asi",
       "provider": "OPENAI",
+      "replaced_by": null,
       "short_name": "Sol"
     },
     "pplx_asi_gpt_56_sol_fast": {
@@ -960,10 +1573,101 @@
         ],
         "default_reasoning_effort": "medium"
       },
-      "description": "由 GPT-5.6 Sol Fast 驱动的电脑",
+      "description": "Computer powered by GPT-5.6 Sol Fast",
       "label": "GPT-5.6 Sol Fast",
       "mode": "asi",
       "provider": "OPENAI",
+      "replaced_by": null,
+      "short_name": "Sol"
+    },
+    "pplx_asi_gpt_6_1_sol": {
+      "computer_effort": {
+        "allowed_reasoning_efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ],
+        "default_reasoning_effort": "medium"
+      },
+      "description": "Computer powered by GPT-6.1 Sol",
+      "label": "GPT-6.1 Sol",
+      "mode": "asi",
+      "provider": "OPENAI",
+      "replaced_by": "pplx_asi_gpt_6_2_sol",
+      "short_name": "Sol"
+    },
+    "pplx_asi_gpt_6_1_sol_fast": {
+      "computer_effort": {
+        "allowed_reasoning_efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ],
+        "default_reasoning_effort": "medium"
+      },
+      "description": "Computer powered by GPT-6.1 Sol Fast",
+      "label": "GPT-6.1 Sol Fast",
+      "mode": "asi",
+      "provider": "OPENAI",
+      "replaced_by": "pplx_asi_gpt_6_2_sol",
+      "short_name": "Sol"
+    },
+    "pplx_asi_gpt_6_1_sol_ultrafast": {
+      "computer_effort": {
+        "allowed_reasoning_efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ],
+        "default_reasoning_effort": "medium"
+      },
+      "description": "Computer powered by GPT-6.1 Sol Ultrafast",
+      "label": "GPT-6.1 Sol Ultrafast",
+      "mode": "asi",
+      "provider": "OPENAI",
+      "replaced_by": "pplx_asi_gpt_6_2_sol",
+      "short_name": "Sol"
+    },
+    "pplx_asi_gpt_6_2_astra": {
+      "computer_effort": {
+        "allowed_reasoning_efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ],
+        "default_reasoning_effort": "medium"
+      },
+      "description": "Computer powered by GPT-6.2 Astra",
+      "label": "GPT-6.2 Astra",
+      "mode": "asi",
+      "provider": "OPENAI",
+      "replaced_by": null,
+      "short_name": "Astra"
+    },
+    "pplx_asi_gpt_6_2_sol": {
+      "computer_effort": {
+        "allowed_reasoning_efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ],
+        "default_reasoning_effort": "medium"
+      },
+      "description": "Computer powered by GPT-6.2 Sol",
+      "label": "GPT-6.2 Sol",
+      "mode": "asi",
+      "provider": "OPENAI",
+      "replaced_by": null,
       "short_name": "Sol"
     },
     "pplx_asi_gpt_6_sol": {
@@ -977,10 +1681,11 @@
         ],
         "default_reasoning_effort": "medium"
       },
-      "description": "由 GPT-6 Sol 驱动的计算机",
+      "description": "Computer powered by GPT-6 Sol",
       "label": "GPT-6 Sol",
       "mode": "asi",
       "provider": "OPENAI",
+      "replaced_by": null,
       "short_name": "Sol"
     },
     "pplx_asi_gpt_6_sol_fast": {
@@ -994,10 +1699,11 @@
         ],
         "default_reasoning_effort": "medium"
       },
-      "description": "由 GPT-6 Sol Fast 驱动的计算机",
+      "description": "Computer powered by GPT-6 Sol Fast",
       "label": "GPT-6 Sol Fast",
       "mode": "asi",
       "provider": "OPENAI",
+      "replaced_by": null,
       "short_name": "Sol"
     },
     "pplx_asi_grok": {
@@ -1009,18 +1715,20 @@
         ],
         "default_reasoning_effort": "high"
       },
-      "description": "由 Grok 4.7 驱动的计算机",
+      "description": "Computer powered by Grok 4.7",
       "label": "Grok 4.7",
       "mode": "asi",
       "provider": "XAI",
+      "replaced_by": null,
       "short_name": null
     },
     "pplx_asi_grok_45": {
       "computer_effort": null,
-      "description": "由 Grok 4.5 驱动的计算机",
+      "description": "Computer powered by Grok 4.5",
       "label": "Grok 4.5",
       "mode": "asi",
       "provider": "XAI",
+      "replaced_by": null,
       "short_name": null
     },
     "pplx_asi_grok_46": {
@@ -1032,18 +1740,20 @@
         ],
         "default_reasoning_effort": "high"
       },
-      "description": "由 Grok 4.6 驱动的电脑",
+      "description": "Computer powered by Grok 4.6",
       "label": "Grok 4.6",
       "mode": "asi",
       "provider": "XAI",
+      "replaced_by": "pplx_asi_grok",
       "short_name": null
     },
     "pplx_asi_kimi": {
       "computer_effort": null,
-      "description": "由 Kimi K2.5 驱动的电脑",
+      "description": "Computer powered by Kimi K2.5",
       "label": "Kimi K2.5",
       "mode": "asi",
       "provider": "FIREWORKS",
+      "replaced_by": null,
       "short_name": null
     },
     "pplx_asi_kimi_k3": {
@@ -1056,10 +1766,11 @@
         ],
         "default_reasoning_effort": "high"
       },
-      "description": "由 Kimi K3 驱动的计算机",
+      "description": "Computer powered by Kimi K3",
       "label": "Kimi K3",
       "mode": "asi",
       "provider": "MOONSHOT_AI",
+      "replaced_by": null,
       "short_name": null
     },
     "pplx_asi_opus": {
@@ -1073,10 +1784,11 @@
         ],
         "default_reasoning_effort": "medium"
       },
-      "description": "由 Claude Opus 5.5 驱动的电脑",
+      "description": "Computer powered by Claude Opus 5.5",
       "label": "Claude Opus 5.5",
       "mode": "asi",
       "provider": "ANTHROPIC",
+      "replaced_by": null,
       "short_name": "Opus 5.5"
     },
     "pplx_asi_opus_fast": {
@@ -1090,26 +1802,29 @@
         ],
         "default_reasoning_effort": "medium"
       },
-      "description": "由 Claude Opus 5.5 驱动的电脑",
+      "description": "Computer powered by Claude Opus 5.5",
       "label": "Claude Opus 5.5",
       "mode": "asi",
       "provider": "ANTHROPIC",
+      "replaced_by": null,
       "short_name": "Opus 5.5 Fast"
     },
     "pplx_asi_opus_thinking": {
       "computer_effort": null,
-      "description": "由 Claude Opus 4.8 思考引擎驱动的电脑",
+      "description": "Computer powered by Claude Opus 4.8 with thinking",
       "label": "Claude Opus 4.8 Thinking",
       "mode": "asi",
       "provider": "ANTHROPIC",
+      "replaced_by": null,
       "short_name": "Opus 4.8"
     },
     "pplx_asi_qwen": {
       "computer_effort": null,
-      "description": "由 Qwen 3.6 Plus 驱动的计算机",
+      "description": "Computer powered by Qwen 3.6 Plus",
       "label": "Qwen 3.6 Plus",
       "mode": "asi",
       "provider": "FIREWORKS",
+      "replaced_by": null,
       "short_name": null
     },
     "pplx_asi_sonnet": {
@@ -1122,106 +1837,119 @@
         ],
         "default_reasoning_effort": "high"
       },
-      "description": "由 Claude Sonnet 5 驱动的计算机",
-      "label": "Claude Sonnet 5",
+      "description": "Computer powered by Claude Sonnet 5.5",
+      "label": "Claude Sonnet 5.5",
       "mode": "asi",
       "provider": "ANTHROPIC",
-      "short_name": "Sonnet 5"
+      "replaced_by": null,
+      "short_name": "Sonnet 5.5"
     },
     "pplx_asi_sonnet_thinking": {
       "computer_effort": null,
-      "description": "由配备思考功能的 Claude Sonnet 5 驱动的计算机",
+      "description": "Computer powered by Claude Sonnet 5 with thinking",
       "label": "Claude Sonnet 5 Thinking",
       "mode": "asi",
       "provider": "ANTHROPIC",
+      "replaced_by": null,
       "short_name": "Sonnet 5"
     },
     "pplx_beta": {
       "computer_effort": null,
-      "description": "包含高级故障排除的多步骤任务",
+      "description": "Multi-step tasks with advanced troubleshooting",
       "label": "Create files and apps",
       "mode": "studio",
       "provider": "PERPLEXITY",
+      "replaced_by": null,
       "short_name": null
     },
     "pplx_pro": {
       "computer_effort": null,
-      "description": "根据查询自动选择最佳模型",
+      "description": "Automatically selects the best model based on the query",
       "label": "Best",
       "mode": "search",
       "provider": null,
+      "replaced_by": null,
       "short_name": null
     },
     "pplx_pro_upgraded": {
       "computer_effort": null,
-      "description": "根据查询内容自动选择响应速度最高的模型",
+      "description": "Automatically selects the most responsive model based on the query",
       "label": "Pro",
       "mode": "search",
       "provider": "PERPLEXITY",
+      "replaced_by": null,
       "short_name": null
     },
     "pplx_sonar_internal_testing": {
       "computer_effort": null,
-      "description": "声纳模型 α 变体",
+      "description": "Sonar model alpha variant",
       "label": "Sonar Testing - Alpha",
       "mode": "search",
       "provider": "SONAR",
+      "replaced_by": null,
       "short_name": null
     },
     "pplx_sonar_internal_testing_v2": {
       "computer_effort": null,
-      "description": "Sonar 模型测试版变体",
+      "description": "Sonar model beta variant",
       "label": "Sonar Testing - Beta",
       "mode": "search",
       "provider": "SONAR",
+      "replaced_by": null,
       "short_name": null
     },
     "pplx_study": {
       "computer_effort": null,
-      "description": "用于常规研究的快速模型",
+      "description": "Fast model for routine research",
       "label": "Study",
       "mode": "study",
       "provider": "PERPLEXITY",
+      "replaced_by": null,
       "short_name": null
     },
     "sora2": {
       "computer_effort": null,
-      "description": "OpenAI 的视频生成模型",
+      "description": "OpenAI's video generation model",
       "label": "Sora 2",
       "mode": "search",
       "provider": "OPENAI",
+      "replaced_by": null,
       "short_name": null
     },
     "sora2pro": {
       "computer_effort": null,
-      "description": "OpenAI 的先进视频生成模型",
+      "description": "OpenAI's advanced video generation model",
       "label": "Sora 2 Pro",
       "mode": "search",
       "provider": "OPENAI",
+      "replaced_by": null,
       "short_name": null
     },
     "turbo": {
       "computer_effort": null,
-      "description": "适应每个查询",
+      "description": "Adapts to each query",
       "label": "Best",
       "mode": "search",
       "provider": "PERPLEXITY",
+      "replaced_by": null,
       "short_name": null
     },
     "veo31": {
       "computer_effort": null,
-      "description": "谷歌的视频生成模型",
+      "description": "Google's video generation model",
       "label": "Veo 3.1",
       "mode": "search",
       "provider": "GOOGLE",
+      "replaced_by": null,
       "short_name": null
     },
     "veo31fast": {
       "computer_effort": null,
-      "description": "谷歌的快速视频生成模型",
+      "description": "Google's fast video generation model",
       "label": "Veo 3.1 Fast",
       "mode": "search",
       "provider": "GOOGLE",
+      "replaced_by": null,
       "short_name": null
     }
   },
@@ -1229,7 +1957,7 @@
   "search_config": [
     {
       "audience": null,
-      "description": "由 Claude Sonnet 5 提供支持的浏览器代理",
+      "description": "Browser agent powered by Claude Sonnet 5",
       "has_new_tag": false,
       "is_default": false,
       "label": "Claude Sonnet 5",
@@ -1241,7 +1969,7 @@
     },
     {
       "audience": null,
-      "description": "由 Claude Opus 4.8 提供支持的浏览器代理",
+      "description": "Browser agent powered by Claude Opus 4.8",
       "has_new_tag": false,
       "is_default": false,
       "label": "Claude Opus 4.8",
@@ -1253,43 +1981,67 @@
     },
     {
       "audience": null,
-      "description": "OpenAI 的多功能模型",
+      "description": "OpenAI's versatile model",
       "has_new_tag": false,
       "is_default": false,
-      "label": "GPT-6 Sol",
-      "non_reasoning_model": "gpt6_sol",
-      "reasoning_model": "gpt6_sol_thinking",
+      "label": "GPT-6.2 Sol",
+      "non_reasoning_model": "gpt6_2_sol",
+      "reasoning_model": "gpt6_2_sol_thinking",
       "subscription_tier": "pro",
       "tag_text": null,
       "text_only_model": false
     },
     {
       "audience": null,
-      "description": "谷歌最新的模型",
-      "has_new_tag": true,
+      "description": "OpenAI's most capable model",
+      "has_new_tag": false,
       "is_default": false,
-      "label": "Gemini 3.8 Flash",
-      "non_reasoning_model": "gemini38flash",
-      "reasoning_model": "gemini38flashthinking",
-      "subscription_tier": "pro",
-      "tag_text": "新",
+      "label": "GPT-6.2 Astra",
+      "non_reasoning_model": "gpt6_2_astra",
+      "reasoning_model": "gpt6_2_astra_thinking",
+      "subscription_tier": "max",
+      "tag_text": null,
       "text_only_model": false
     },
     {
       "audience": null,
-      "description": "Anthropic 的快速模型",
+      "description": "Google's latest model",
       "has_new_tag": false,
       "is_default": false,
-      "label": "Claude Sonnet 5",
-      "non_reasoning_model": "claude50sonnet",
-      "reasoning_model": "claude50sonnetthinking",
+      "label": "Gemini 4 Neon",
+      "non_reasoning_model": "geminineon",
+      "reasoning_model": "geminineonthinking",
       "subscription_tier": "pro",
       "tag_text": null,
       "text_only_model": false
     },
     {
       "audience": null,
-      "description": "Anthropic 最新模型",
+      "description": "Gemini 4 Hydrogen from Google",
+      "has_new_tag": false,
+      "is_default": false,
+      "label": "Gemini 4 Hydrogen",
+      "non_reasoning_model": "gemini4hydrogen",
+      "reasoning_model": "gemini4hydrogenthinking",
+      "subscription_tier": "pro",
+      "tag_text": null,
+      "text_only_model": false
+    },
+    {
+      "audience": null,
+      "description": "Anthropic's fast model",
+      "has_new_tag": false,
+      "is_default": false,
+      "label": "Claude Sonnet 5.5",
+      "non_reasoning_model": "claude55sonnet",
+      "reasoning_model": "claude55sonnetthinking",
+      "subscription_tier": "pro",
+      "tag_text": null,
+      "text_only_model": false
+    },
+    {
+      "audience": null,
+      "description": "Anthropic's latest model",
       "has_new_tag": false,
       "is_default": false,
       "label": "Claude Opus 5.5",
@@ -1301,7 +2053,19 @@
     },
     {
       "audience": null,
-      "description": "Moonshot AI 的最新模型。托管在美国。",
+      "description": "Anthropic's most capable model",
+      "has_new_tag": false,
+      "is_default": false,
+      "label": "Claude Fable 5.2",
+      "non_reasoning_model": "claudefable52",
+      "reasoning_model": "claudefable52thinking",
+      "subscription_tier": "max",
+      "tag_text": null,
+      "text_only_model": false
+    },
+    {
+      "audience": null,
+      "description": "Moonshot AI's latest model. Hosted in the US.",
       "has_new_tag": false,
       "is_default": false,
       "label": "Kimi K3",
@@ -1313,39 +2077,39 @@
     },
     {
       "audience": null,
-      "description": "Z.ai 的最先进模型。托管于美国。",
-      "has_new_tag": true,
+      "description": "Z.ai's most advanced model. Hosted in the US.",
+      "has_new_tag": false,
       "is_default": false,
       "label": "GLM 5.3",
       "non_reasoning_model": null,
       "reasoning_model": "glm_5_3_thinking",
       "subscription_tier": "pro",
-      "tag_text": "新",
+      "tag_text": null,
       "text_only_model": false
     },
     {
       "audience": null,
-      "description": "xAI 的最先进模型",
-      "has_new_tag": true,
+      "description": "xAI's most advanced model",
+      "has_new_tag": false,
       "is_default": false,
       "label": "Grok 4.7",
       "non_reasoning_model": "grok47",
       "reasoning_model": "grok47thinking",
       "subscription_tier": "pro",
-      "tag_text": "新",
+      "tag_text": null,
       "text_only_model": false
     },
     {
       "audience": null,
-      "description": "英伟达的 Nemotron 3 Ultra 550B 模型",
+      "description": "NVIDIA's Nemotron 3.5 Super VL model",
       "has_new_tag": false,
       "is_default": false,
-      "label": "Nemotron 3 Ultra",
+      "label": "Nemotron 3.5 Super VL",
       "non_reasoning_model": null,
-      "reasoning_model": "nv_nemotron_3_ultra",
+      "reasoning_model": "nv_nemotron_3_5_super",
       "subscription_tier": "pro",
       "tag_text": null,
-      "text_only_model": false
+      "text_only_model": true
     }
   ]
 }
